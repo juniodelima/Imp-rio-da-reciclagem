@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+Thumbs.db
+# fotos originais (as versoes otimizadas ficam em public/images)
+Gemini_Generated_Image_*.jpeg
